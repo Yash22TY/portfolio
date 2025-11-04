@@ -1,0 +1,19 @@
+/* app/globals.css */
+@import 'tailwindcss'; 
+/* Custom base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  color: #333;
+}
+
+/* Optional: Utility for sections for consistent padding */
+@layer components {
+  .section {
+    padding: 4rem 1rem;
+    text-align: center;
+  }
+}
